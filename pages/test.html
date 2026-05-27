@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Testes & Exames | UCM HelpDesk</title>
+    <link rel="stylesheet" href="../assets/css/base.css">
+    <link rel="stylesheet" href="../assets/css/components.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-slate-50 min-h-screen flex flex-col font-sans selection:bg-orange-200 selection:text-orange-900">
+
+    <header class="glass-header sticky top-0 z-50 transition-all duration-300 border-b border-gray-100">
+        <div class="container-premium flex items-center justify-between py-4">
+            <div class="flex items-center gap-3">
+                <a href="../index.html" class="p-2 rounded-full hover:bg-gray-100 transition-colors text-gray-500 hover:text-gray-900" title="Voltar ao início">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-5 h-5">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M10.5 19.5 3 12m0 0 7.5-7.5M3 12h18" />
+                    </svg>
+                </a>
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-blue-900 to-blue-600 flex items-center justify-center text-white font-bold shadow-lg shadow-blue-900/20">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-6 h-6">
+                            <path d="M11.25 4.533A9.707 9.707 0 0 0 6 3a9.735 9.735 0 0 0-3.25.555.75.75 0 0 0-.5.707v14.25a.75.75 0 0 0 1 .707A8.237 8.237 0 0 1 6 18.75c1.995 0 3.823.707 5.25 1.886V4.533ZM12.75 20.636A8.214 8.214 0 0 1 18 18.75c1.68 0 3.282.466 4.75 1.285a.75.75 0 0 0 1-.707V4.262a.75.75 0 0 0-.5-.707A9.735 9.735 0 0 0 18 3a9.707 9.707 0 0 0-5.25 1.533v16.103Z" />
+                        </svg>
+                    </div>
+                    <span class="text-xl font-bold text-blue-600 leading-tight">UCM HelpDesk</span>
+                </div>
+            </div>
+            <span class="text-sm font-medium text-orange-600 bg-orange-50 px-3 py-1 rounded-full border border-orange-100">Testes & Exames</span>
+        </div>
+    </header>
+
+    <main class="flex-1">
+        <!-- Hero Section for Testes -->
+        <section class="relative pt-16 pb-12 overflow-hidden bg-white border-b border-gray-100">
+            <div class="absolute inset-0 bg-gradient-to-b from-orange-50/80 to-transparent"></div>
+            <!-- Decorative circle -->
+            <div class="absolute -top-24 -right-24 w-96 h-96 bg-orange-400/10 rounded-full blur-3xl"></div>
+
+            <div class="container-premium relative text-center max-w-3xl">
+                <div
+                    class="inline-flex items-center justify-center p-3 bg-orange-100 text-orange-600 rounded-2xl mb-6 shadow-sm border border-orange-200 animate-fade-in-up">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                        stroke="currentColor" class="w-8 h-8">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M12 7.5h1.5m-1.5 3h1.5m-7.5 3h7.5m-7.5 3h7.5m3-9h3.375c.621 0 1.125.504 1.125 1.125V18a2.25 2.25 0 0 1-2.25 2.25M16.5 7.5V18a2.25 2.25 0 0 0 2.25 2.25M16.5 7.5V4.875c0-.621-.504-1.125-1.125-1.125H4.125C3.504 3.75 3 4.254 3 4.875V18a2.25 2.25 0 0 0 2.25 2.25h13.5M6 7.5h3v3H6v-3Z" />
+                    </svg>
+                </div>
+                <h1
+                    class="text-4xl md:text-5xl font-extrabold tracking-tight text-gray-900 mb-4 animate-fade-in-up animate-delay-100">
+                    Testes & Exames
+                </h1>
+                <p class="text-lg text-gray-500 animate-fade-in-up animate-delay-200">
+                    Consulte os regulamentos, procedimentos de avaliação, fraudes e recursos.
+                </p>
+            </div>
+        </section>
+
+        <!-- Content Section -->
+        <section class="py-12">
+            <div class="container-premium max-w-3xl">
+
+                <div class="flex items-center gap-3 mb-8">
+                    <h2 class="text-2xl font-bold tracking-tight text-gray-900">Processo de Avaliação</h2>
+                    <div class="flex-1 h-px bg-gradient-to-r from-gray-200 to-transparent"></div>
+                </div>
+
+                <div class="space-y-4">
+                    <!-- Testes -->
+                    <div class="group bg-white rounded-2xl border border-gray-100 shadow-sm hover:shadow-md transition-all duration-300 overflow-hidden animate-fade-in-up animate-delay-100"
+                        onclick="toggleCollapse(this)">
+                        <div class="flex items-center justify-between p-5 cursor-pointer select-none">
+                            <div class="flex items-center gap-4">
+                                <div class="w-12 h-12 rounded-xl bg-orange-50 flex items-center justify-center text-orange-600 group-hover:bg-orange-500 group-hover:text-white transition-colors duration-300">
+                                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="m16.862 4.487 1.687-1.688a1.875 1.875 0 1 1 2.652 2.652L10.582 16.07a4.5 4.5 0 0 1-1.897 1.13L6 18l.8-2.685a4.5 4.5 0 0 1 1.13-1.897l8.932-8.931Zm0 0L19.5 7.125M18 14v4.75A2.25 2.25 0 0 1 15.75 21H5.25A2.25 2.25 0 0 1 3 18.75V8.25A2.25 2.25 0 0 1 5.25 6H10" />
+                                    </svg>
+                                </div>
+                                <h3 class="text-lg font-semibold text-gray-900">Realização de Testes</h3>
+                            </div>
+                            <div
+                                class="w-8 h-8 rounded-full bg-gray-50 flex items-center justify-center text-gray-400 group-hover:bg-gray-100 group-hover:text-gray-900 transition-colors">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                                    stroke="currentColor"
+                                    class="w-5 h-5 collapse-icon transition-transform duration-300">
+                                    <path stroke-linecap="round" stroke-linejoin="round"
+                                        d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                                </svg>
+                            </div>
+                        </div>
+
+                        <div class="collapse-content max-h-0 transition-all duration-500 ease-in-out bg-slate-50/50">
+                            <div class="p-6 pt-2 space-y-4 collapse-content-inner border-t border-gray-100">
+                                <div
+                                    class="bg-white p-5 rounded-xl border border-gray-100 shadow-sm text-gray-600 leading-relaxed">
+                                    <p>Os testes são geralmente realizados após aproximadamente um mês de aulas.</p>
+                                </div>
+                                <div
+                                    class="bg-white p-5 rounded-xl border border-gray-100 shadow-sm text-gray-600 leading-relaxed">
+                                    <p>Todas as avaliações decorrem durante a semana de testes, definida pela
+                                        instituição.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Perda de Teste -->
+                    <div class="group bg-white rounded-2xl border border-gray-100 shadow-sm hover:shadow-md transition-all duration-300 overflow-hidden animate-fade-in-up animate-delay-200"
+                        onclick="toggleCollapse(this)">
+                        <div class="flex items-center justify-between p-5 cursor-pointer select-none">
+                            <div class="flex items-center gap-4">
+                                <div class="w-12 h-12 rounded-xl bg-orange-50 flex items-center justify-center text-orange-600 group-hover:bg-orange-500 group-hover:text-white transition-colors duration-300">
+                                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m9-.75a9 9 0 1 1-18 0 9 9 0 0 1 18 0Zm-9 3.75h.008v.008H12v-.008Z" />
+                                    </svg>
+                                </div>
+                                <h3 class="text-lg font-semibold text-gray-900">Perda de Teste</h3>
+                            </div>
+                            <div
+                                class="w-8 h-8 rounded-full bg-gray-50 flex items-center justify-center text-gray-400 group-hover:bg-gray-100 group-hover:text-gray-900 transition-colors">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                                    stroke="currentColor"
+                                    class="w-5 h-5 collapse-icon transition-transform duration-300">
+                                    <path stroke-linecap="round" stroke-linejoin="round"
+                                        d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                                </svg>
+                            </div>
+                        </div>
+
+                        <div class="collapse-content max-h-0 transition-all duration-500 ease-in-out bg-slate-50/50">
+                            <div class="p-6 pt-2 space-y-4 collapse-content-inner border-t border-gray-100">
+                                <div
+                                    class="bg-white p-5 rounded-xl border border-gray-100 shadow-sm text-gray-600 leading-relaxed">
+                                    <p>Em caso de ausência ao teste, o estudante deverá escrever uma carta dirigida à
+                                        direção explicando o motivo da falta.</p>
+                                </div>
+                                <div
+                                    class="bg-white p-5 rounded-xl border border-gray-100 shadow-sm text-gray-600 leading-relaxed">
+                                    <p>Após aprovação da justificação, será necessário efetuar o pagamento da taxa
+                                        correspondente para a realização do teste.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Exames -->
+                    <div class="group bg-white rounded-2xl border border-gray-100 shadow-sm hover:shadow-md transition-all duration-300 overflow-hidden animate-fade-in-up animate-delay-300"
+                        onclick="toggleCollapse(this)">
+                        <div class="flex items-center justify-between p-5 cursor-pointer select-none">
+                            <div class="flex items-center gap-4">
+                                <div class="w-12 h-12 rounded-xl bg-orange-50 flex items-center justify-center text-orange-600 group-hover:bg-orange-500 group-hover:text-white transition-colors duration-300">
+                                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="m16.862 4.487 1.687-1.688a1.875 1.875 0 1 1 2.652 2.652L10.582 16.07a4.5 4.5 0 0 1-1.897 1.13L6 18l.8-2.685a4.5 4.5 0 0 1 1.13-1.897l8.932-8.931Zm0 0L19.5 7.125M18 14v4.75A2.25 2.25 0 0 1 15.75 21H5.25A2.25 2.25 0 0 1 3 18.75V8.25A2.25 2.25 0 0 1 5.25 6H10" />
+                                    </svg>
+                                </div>
+                                <h3 class="text-lg font-semibold text-gray-900">Exames Finais</h3>
+                            </div>
+                            <div class="w-8 h-8 rounded-full bg-gray-50 flex items-center justify-center text-gray-400 group-hover:bg-gray-100 group-hover:text-gray-900 transition-colors">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                                    stroke="currentColor"
+                                    class="w-5 h-5 collapse-icon transition-transform duration-300">
+                                    <path stroke-linecap="round" stroke-linejoin="round"
+                                        d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                                </svg>
+                            </div>
+                        </div>
+
+                        <div class="collapse-content max-h-0 transition-all duration-500 ease-in-out bg-slate-50/50">
+                            <div class="p-6 pt-2 space-y-4 collapse-content-inner border-t border-gray-100">
+                                <div
+                                    class="bg-white p-5 rounded-xl border border-gray-100 shadow-sm text-gray-600 leading-relaxed">
+                                    <p>Os exames são realizados no final de cada semestre.</p>
+                                </div>
+                                <div
+                                    class="bg-white p-5 rounded-xl border border-gray-100 shadow-sm text-gray-600 leading-relaxed">
+                                    <p>Apenas estudantes com média igual ou superior a 10 valores são admitidos ao
+                                        exame.</p>
+                                </div>
+                                <div
+                                    class="flex items-start gap-4 bg-red-50 border border-red-200/60 rounded-xl p-4 shadow-sm">
+                                    <div class="bg-red-100 p-2.5 rounded-lg text-red-600 shrink-0">
+                                       <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m-9.303 3.376c-.866 1.5.217 3.374 1.948 3.374h14.71c1.73 0 2.813-1.874 1.948-3.374L13.949 3.378c-.866-1.5-3.032-1.5-3.898 0L2.697 16.126ZM12 15.75h.007v.008H12v-.008Z" />
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <h4 class="text-sm font-semibold text-red-900 mb-1">Aviso Crítico</h4>
+                                        <p class="text-sm text-red-800/80 leading-relaxed">
+                                            Estudantes com média inferior a 10 valores excluem a cadeira.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Exclusão -->
+                    <div class="group bg-white rounded-2xl border border-gray-100 shadow-sm hover:shadow-md transition-all duration-300 overflow-hidden animate-fade-in-up animate-delay-400"
+                        onclick="toggleCollapse(this)">
+                        <div class="flex items-center justify-between p-5 cursor-pointer select-none">
+                            <div class="flex items-center gap-4">
+                                <div class="w-12 h-12 rounded-xl bg-orange-50 flex items-center justify-center text-orange-600 group-hover:bg-orange-500 group-hover:text-white transition-colors duration-300">
+                                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                                        stroke-width="1.5" stroke="currentColor" class="w-6 h-6">
+                                        <path stroke-linecap="round" stroke-linejoin="round"
+                                            d="M18.364 18.364A9 9 0 0 0 5.636 5.636m12.728 12.728A9 9 0 0 1 5.636 5.636m12.728 12.728L5.636 5.636" />
+                                    </svg>
+                                </div>
+                                <h3 class="text-lg font-semibold text-gray-900">Exclusão da Cadeira</h3>
+                            </div>
+                            <div
+                                class="w-8 h-8 rounded-full bg-gray-50 flex items-center justify-center text-gray-400 group-hover:bg-gray-100 group-hover:text-gray-900 transition-colors">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                                    stroke="currentColor"
+                                    class="w-5 h-5 collapse-icon transition-transform duration-300">
+                                    <path stroke-linecap="round" stroke-linejoin="round"
+                                        d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                                </svg>
+                            </div>
+                        </div>
+
+                        <div class="collapse-content max-h-0 transition-all duration-500 ease-in-out bg-slate-50/50">
+                            <div class="p-6 pt-2 space-y-4 collapse-content-inner border-t border-gray-100">
+                                <div
+                                    class="bg-white p-5 rounded-xl border border-gray-100 shadow-sm text-gray-600 leading-relaxed">
+                                    <p>A exclusão da cadeira implica repetir novamente a disciplina, acompanhando todas
+                                        as aulas no ano seguinte.</p>
+                                </div>
+                                <div
+                                    class="flex items-start gap-4 bg-amber-50 border border-amber-200/60 rounded-xl p-4 shadow-sm">
+                                    <div class="bg-amber-100 p-2.5 rounded-lg text-amber-700 shrink-0">
+                                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                                            stroke-width="1.5" stroke="currentColor" class="w-5 h-5">
+                                            <path stroke-linecap="round" stroke-linejoin="round"
+                                                d="M12 18v-5.25m0 0a6.01 6.01 0 0 0 1.5-.189m-1.5.189a6.01 6.01 0 0 1-1.5-.189m3.75 7.478a12.06 12.06 0 0 1-4.5 0m3.75 2.383a14.406 14.406 0 0 1-3 0M14.25 18v-.192c0-.983.658-1.829 1.508-2.336 1.53-.909 2.492-2.556 2.492-4.322C18.25 7.519 15.45 5.25 12 5.25c-3.45 0-6.25 2.269-6.25 5.922 0 1.766.962 3.413 2.492 4.322.85.507 1.508 1.353 1.508 2.336v.192" />
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <h4 class="text-sm font-semibold text-amber-900 mb-1">Dica</h4>
+                                        <p class="text-sm text-amber-800/80 leading-relaxed">
+                                            Recomenda-se máximo empenho académico durante o semestre para evitar este
+                                            cenário.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Fraude -->
+                    <div class="group bg-white rounded-2xl border border-gray-100 shadow-sm hover:shadow-md transition-all duration-300 overflow-hidden animate-fade-in-up animate-delay-500"
+                        onclick="toggleCollapse(this)">
+                        <div class="flex items-center justify-between p-5 cursor-pointer select-none">
+                            <div class="flex items-center gap-4">
+                                <div class="w-12 h-12 rounded-xl bg-orange-50 flex items-center justify-center text-orange-600 group-hover:bg-orange-500 group-hover:text-white transition-colors duration-300">
+                                   <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m-9.303 3.376c-.866 1.5.217 3.374 1.948 3.374h14.71c1.73 0 2.813-1.874 1.948-3.374L13.949 3.378c-.866-1.5-3.032-1.5-3.898 0L2.697 16.126ZM12 15.75h.007v.008H12v-.008Z" />
+                                    </svg>
+                                </div>
+                                <h3 class="text-lg font-semibold text-gray-900">Fraude Académica</h3>
+                            </div>
+                            <div
+                                class="w-8 h-8 rounded-full bg-gray-50 flex items-center justify-center text-gray-400 group-hover:bg-gray-100 group-hover:text-gray-900 transition-colors">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                                    stroke="currentColor"
+                                    class="w-5 h-5 collapse-icon transition-transform duration-300">
+                                    <path stroke-linecap="round" stroke-linejoin="round"
+                                        d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                                </svg>
+                            </div>
+                        </div>
+
+                        <div class="collapse-content max-h-0 transition-all duration-500 ease-in-out bg-slate-50/50">
+                            <div class="p-6 pt-2 space-y-4 collapse-content-inner border-t border-gray-100">
+                                <div
+                                    class="flex items-start gap-4 bg-red-50 border border-red-200/60 rounded-xl p-4 shadow-sm">
+                                    <div class="bg-red-100 p-2.5 rounded-lg text-red-600 shrink-0">
+                                         <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                                        stroke-width="1.5" stroke="currentColor" class="w-6 h-6">
+                                        <path stroke-linecap="round" stroke-linejoin="round"
+                                            d="M18.364 18.364A9 9 0 0 0 5.636 5.636m12.728 12.728A9 9 0 0 1 5.636 5.636m12.728 12.728L5.636 5.636" />
+                                    </svg>
+                                    </div>
+                                    <div>
+                                        <h4 class="text-sm font-semibold text-red-900 mb-1">Tolerância Zero</h4>
+                                        <p class="text-sm text-red-800/80 leading-relaxed">
+                                            O estudante apanhado com cábulas ou envolvido em fraude académica poderá
+                                            sofrer penalizações severas, incluindo exclusão.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Recorrência -->
+                    <div class="group bg-white rounded-2xl border border-gray-100 shadow-sm hover:shadow-md transition-all duration-300 overflow-hidden animate-fade-in-up animate-delay-[600ms]"
+                        onclick="toggleCollapse(this)">
+                        <div class="flex items-center justify-between p-5 cursor-pointer select-none">
+                            <div class="flex items-center gap-4">
+                                <div
+                                    class="w-12 h-12 rounded-xl bg-orange-50 flex items-center justify-center text-orange-600 group-hover:bg-orange-500 group-hover:text-white transition-colors duration-300">
+                                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                                        stroke-width="1.5" stroke="currentColor" class="w-6 h-6">
+                                        <path stroke-linecap="round" stroke-linejoin="round"
+                                            d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0 3.181 3.183a8.25 8.25 0 0 0 13.803-3.7M4.031 9.865a8.25 8.25 0 0 1 13.803-3.7l3.181 3.182m0-4.991v4.99" />
+                                    </svg>
+                                </div>
+                                <h3 class="text-lg font-semibold text-gray-900">Recorrência e Revisão</h3>
+                            </div>
+                            <div
+                                class="w-8 h-8 rounded-full bg-gray-50 flex items-center justify-center text-gray-400 group-hover:bg-gray-100 group-hover:text-gray-900 transition-colors">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                                    stroke="currentColor"
+                                    class="w-5 h-5 collapse-icon transition-transform duration-300">
+                                    <path stroke-linecap="round" stroke-linejoin="round"
+                                        d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                                </svg>
+                            </div>
+                        </div>
+
+                        <div class="collapse-content max-h-0 transition-all duration-500 ease-in-out bg-slate-50/50">
+                            <div class="p-6 pt-2 space-y-4 collapse-content-inner border-t border-gray-100">
+                                <div
+                                    class="bg-white p-5 rounded-xl border border-gray-100 shadow-sm text-gray-600 leading-relaxed">
+                                    <p>A recorrência é normalmente realizada duas semanas após a publicação dos
+                                        resultados.</p>
+                                </div>
+                                <div
+                                    class="bg-white p-5 rounded-xl border border-gray-100 shadow-sm text-gray-600 leading-relaxed">
+                                    <p>O estudante pode solicitar revisão e recorreção do exame mediante pagamento de
+                                        taxa.</p>
+                                </div>
+                                <div
+                                    class="bg-white p-5 rounded-xl border border-gray-100 shadow-sm text-gray-600 leading-relaxed">
+                                    <p>Quem reprovar poderá repetir apenas o exame no próximo ano, sem necessidade de
+                                        assistir novamente às aulas.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Transição de Ano -->
+                    <div class="group bg-white rounded-2xl border border-gray-100 shadow-sm hover:shadow-md transition-all duration-300 overflow-hidden animate-fade-in-up animate-delay-[700ms]"
+                        onclick="toggleCollapse(this)">
+                        <div class="flex items-center justify-between p-5 cursor-pointer select-none">
+                            <div class="flex items-center gap-4">
+                                <div class="w-12 h-12 rounded-xl bg-orange-50 flex items-center justify-center text-orange-600 group-hover:bg-orange-500 group-hover:text-white transition-colors duration-300">
+                                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 9V5.25A2.25 2.25 0 0 1 10.5 3h6a2.25 2.25 0 0 1 2.25 2.25v13.5A2.25 2.25 0 0 1 16.5 21h-6a2.25 2.25 0 0 1-2.25-2.25V15M12 9l3 3m0 0-3 3m3-3H2.25" />
+                                    </svg>
+                                </div>
+                                <h3 class="text-lg font-semibold text-gray-900">Transição de Ano</h3>
+                            </div>
+                            <div
+                                class="w-8 h-8 rounded-full bg-gray-50 flex items-center justify-center text-gray-400 group-hover:bg-gray-100 group-hover:text-gray-900 transition-colors">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                                    stroke="currentColor"
+                                    class="w-5 h-5 collapse-icon transition-transform duration-300">
+                                    <path stroke-linecap="round" stroke-linejoin="round"
+                                        d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                                </svg>
+                            </div>
+                        </div>
+
+                        <div class="collapse-content max-h-0 transition-all duration-500 ease-in-out bg-slate-50/50">
+                            <div class="p-6 pt-2 space-y-4 collapse-content-inner border-t border-gray-100">
+                                <div
+                                    class="flex items-start gap-4 bg-red-50 border border-red-200/60 rounded-xl p-4 shadow-sm">
+                                    <div class="bg-red-100 p-2.5 rounded-lg text-red-600 shrink-0">
+                                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m-9.303 3.376c-.866 1.5.217 3.374 1.948 3.374h14.71c1.73 0 2.813-1.874 1.948-3.374L13.949 3.378c-.866-1.5-3.032-1.5-3.898 0L2.697 16.126ZM12 15.75h.007v.008H12v-.008Z" />
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <h4 class="text-sm font-semibold text-red-900 mb-1">Aviso</h4>
+                                        <p class="text-sm text-red-800/80 leading-relaxed">
+                                            Estudantes com reprovação em mais de 3 cadeiras não poderão transitar para o
+                                            ano seguinte.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Taxas -->
+                    <div class="group bg-white rounded-2xl border border-gray-100 shadow-sm hover:shadow-md transition-all duration-300 overflow-hidden animate-fade-in-up animate-delay-[800ms]"
+                        onclick="toggleCollapse(this)">
+                        <div class="flex items-center justify-between p-5 cursor-pointer select-none">
+                            <div class="flex items-center gap-4">
+                                <div
+                                    class="w-12 h-12 rounded-xl bg-orange-50 flex items-center justify-center text-orange-600 group-hover:bg-orange-500 group-hover:text-white transition-colors duration-300">
+                                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                                        stroke-width="1.5" stroke="currentColor" class="w-6 h-6">
+                                        <path stroke-linecap="round" stroke-linejoin="round"
+                                            d="M2.25 18.75a60.07 60.07 0 0 1 15.797 2.101c.727.198 1.453-.342 1.453-1.096V18.75M3.75 4.5v.75A.75.75 0 0 1 3 6h-.75m0 0v-.375c0-.621.504-1.125 1.125-1.125H20.25M2.25 6v9m18-10.5v.75c0 .414.336.75.75.75h.75m-1.5-1.5h.375c.621 0 1.125.504 1.125 1.125v9.75c0 .621-.504 1.125-1.125 1.125h-.375m1.5-1.5H21a.75.75 0 0 0-.75.75v.75m0 0H3.75m0 0h-.375a1.125 1.125 0 0 1-1.125-1.125V15m1.5 1.5v-.75A.75.75 0 0 0 3 15h-.75M15 10.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0Zm3 0h.008v.008H18V10.5Zm-12 0h.008v.008H6V10.5Z" />
+                                    </svg>
+                                </div>
+                                <h3 class="text-lg font-semibold text-gray-900">Taxas</h3>
+                            </div>
+                            <div
+                                class="w-8 h-8 rounded-full bg-gray-50 flex items-center justify-center text-gray-400 group-hover:bg-gray-100 group-hover:text-gray-900 transition-colors">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                                    stroke="currentColor"
+                                    class="w-5 h-5 collapse-icon transition-transform duration-300">
+                                    <path stroke-linecap="round" stroke-linejoin="round"
+                                        d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                                </svg>
+                            </div>
+                        </div>
+
+                        <div class="collapse-content max-h-0 transition-all duration-500 ease-in-out bg-slate-50/50">
+                            <div class="p-6 pt-2 space-y-8 collapse-content-inner border-t border-gray-100">
+
+                                <!-- Tabela de Taxas -->
+                                <div class="bg-white rounded-2xl border border-gray-100 overflow-hidden shadow-sm">
+                                    <div class="bg-orange-50/50 px-6 py-4 border-b border-gray-100 flex items-center gap-3">
+                                        <h4 class="font-bold text-gray-900">Tabela de Taxas</h4>
+                                    </div>
+                                    
+                                    <div class="p-6 grid grid-cols-1 md:grid-cols-2 gap-6 bg-white">
+                                        <!-- Taxas Simples (Uma Modalidade) -->
+                                        <div>
+                                            <h5 class="text-xs font-semibold text-gray-400 uppercase tracking-wider mb-3">Exame de Recorrência</h5>
+                                            <div class="bg-gray-50 rounded-xl p-4 border border-gray-100 h-[72px] flex items-center">
+                                                <p class="font-bold text-gray-900 text-lg">787,50 <span class="text-xs text-gray-400 ml-1">MZN</span></p>
+                                            </div>
+                                        </div>
+
+                                        <div>
+                                            <h5 class="text-xs font-semibold text-gray-400 uppercase tracking-wider mb-3">Exame Especial</h5>
+                                            <div class="bg-gray-50 rounded-xl p-4 border border-gray-100 h-[72px] flex items-center">
+                                                <p class="font-bold text-gray-900 text-lg">2.625,00 <span class="text-xs text-gray-400 ml-1">MZN</span></p>
+                                            </div>
+                                        </div>
+
+                                        <div>
+                                            <h5 class="text-xs font-semibold text-gray-400 uppercase tracking-wider mb-3">Teste Extraordinário</h5>
+                                            <div class="bg-gray-50 rounded-xl p-4 border border-gray-100 h-[72px] flex items-center">
+                                                <p class="font-bold text-gray-900 text-lg">787,50 <span class="text-xs text-gray-400 ml-1">MZN</span></p>
+                                            </div>
+                                        </div>
+
+                                        <div>
+                                            <h5 class="text-xs font-semibold text-gray-400 uppercase tracking-wider mb-3">Recorreção de Exames</h5>
+                                            <div class="bg-gray-50 rounded-xl p-4 border border-gray-100 h-[72px] flex items-center">
+                                                <p class="font-bold text-gray-900 text-lg">3.150,00 <span class="text-xs text-gray-400 ml-1">MZN</span></p>
+                                            </div>
+                                        </div>
+
+                                        <!-- Taxas com Duas Modalidades (Licenciatura / Mestrado) -->
+                                        <div class="md:col-span-2 pt-4 border-t border-gray-100">
+                                            <h5 class="text-xs font-semibold text-gray-400 uppercase tracking-wider mb-3">Exame Extraordinário</h5>
+                                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                                <div class="bg-gray-50 rounded-xl p-4 border border-gray-100">
+                                                    <p class="text-sm text-gray-500 mb-1">Licenciatura</p>
+                                                    <p class="font-bold text-gray-900 text-lg">3.150,00 <span class="text-xs text-gray-400 ml-1">MZN</span></p>
+                                                </div>
+                                                <div class="bg-orange-50/50 rounded-xl p-4 border border-orange-100/50">
+                                                    <p class="text-sm text-orange-600 mb-1">Mestrado</p>
+                                                    <p class="font-bold text-orange-900 text-lg">6.300,00 <span class="text-xs text-orange-400 ml-1">MZN</span></p>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="md:col-span-2 pt-2 border-t border-gray-100">
+                                            <h5 class="text-xs font-semibold text-gray-400 uppercase tracking-wider mb-3">Exame de Melhoria de Notas</h5>
+                                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                                <div class="bg-gray-50 rounded-xl p-4 border border-gray-100">
+                                                    <p class="text-sm text-gray-500 mb-1">Licenciatura</p>
+                                                    <p class="font-bold text-gray-900 text-lg">1.575,00 <span class="text-xs text-gray-400 ml-1">MZN</span></p>
+                                                </div>
+                                                <div class="bg-orange-50/50 rounded-xl p-4 border border-orange-100/50">
+                                                    <p class="text-sm text-orange-600 mb-1">Mestrado</p>
+                                                    <p class="font-bold text-orange-900 text-lg">3.150,00 <span class="text-xs text-orange-400 ml-1">MZN</span></p>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="md:col-span-2 pt-2 border-t border-gray-100">
+                                            <h5 class="text-xs font-semibold text-gray-400 uppercase tracking-wider mb-3">Repetição de Disciplina / Módulo</h5>
+                                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                                <div class="bg-gray-50 rounded-xl p-4 border border-gray-100">
+                                                    <p class="text-sm text-gray-500 mb-1">Licenciatura</p>
+                                                    <p class="font-bold text-gray-900 text-lg">7.560,00 <span class="text-xs text-gray-400 ml-1">MZN</span></p>
+                                                </div>
+                                                <div class="bg-orange-50/50 rounded-xl p-4 border border-orange-100/50">
+                                                    <p class="text-sm text-orange-600 mb-1">Mestrado</p>
+                                                    <p class="font-bold text-orange-900 text-lg">19.740,00 <span class="text-xs text-orange-400 ml-1">MZN</span></p>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="mt-auto py-8 border-t border-gray-200/60 bg-white">
+        <div class="container-premium flex flex-col md:flex-row items-center justify-between gap-4">
+            <div class="flex items-center gap-2">
+                <div class="w-8 h-8 rounded-xl bg-gradient-to-br from-blue-900 to-blue-600 flex items-center justify-center text-white font-bold shadow-lg shadow-blue-900/20">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-4 h-4">
+                        <path d="M11.25 4.533A9.707 9.707 0 0 0 6 3a9.735 9.735 0 0 0-3.25.555.75.75 0 0 0-.5.707v14.25a.75.75 0 0 0 1 .707A8.237 8.237 0 0 1 6 18.75c1.995 0 3.823.707 5.25 1.886V4.533ZM12.75 20.636A8.214 8.214 0 0 1 18 18.75c1.68 0 3.282.466 4.75 1.285a.75.75 0 0 0 1-.707V4.262a.75.75 0 0 0-.5-.707A9.735 9.735 0 0 0 18 3a9.707 9.707 0 0 0-5.25 1.533v16.103Z" />
+                    </svg>
+                </div>
+                <div class="flex flex-col">
+                    <span class="text-sm font-semibold text-blue-600">UCM HelpDesk</span>
+                </div>
+            </div>
+            <p class="text-sm text-gray-500">© 2026 UCM HelpDesk. Todos os direitos reservados.</p>
+        </div>
+        <p class="text-sm text-gray-500 text-center">
+            Desenvolvido com <span class="heart">❤</span> pela <a href="https://mindstack.online" target="_blank" class="relative inline-block text-[#f58b1d] after:content-[''] after:absolute after:left-0 after:bottom-0 after:h-[2px] after:w-full after:bg-[#f58b1d] after:origin-right after:scale-x-0 after:transition-transform after:duration-300 hover:after:origin-left hover:after:scale-x-100">Mindstack</a>
+        </p>
+    </footer>
+
+    <script src="../assets/js/colapse.js"></script>
+</body>
+
+</html>
