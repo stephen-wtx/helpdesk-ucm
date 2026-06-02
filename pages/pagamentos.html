@@ -15,24 +15,64 @@
 </head>
 <body class="bg-slate-50 min-h-screen flex flex-col font-sans selection:bg-blue-200 selection:text-blue-900">
 
-    <header class="glass-header sticky top-0 z-50 transition-all duration-300 border-b border-gray-100">
-        <div class="container-premium flex items-center justify-between py-4">
-            <div class="flex items-center gap-3">
-                <a href="../home.html" class="p-2 rounded-full hover:bg-gray-100 transition-colors text-gray-500 hover:text-gray-900" title="Voltar ao início">
-                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-5 h-5">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M10.5 19.5 3 12m0 0 7.5-7.5M3 12h18" />
-                    </svg>
-                </a>
-                <div class="flex items-center gap-3">
-                    <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-blue-900 to-blue-600 flex items-center justify-center text-white font-bold shadow-lg shadow-blue-900/20">
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-6 h-6">
-                            <path d="M11.25 4.533A9.707 9.707 0 0 0 6 3a9.735 9.735 0 0 0-3.25.555.75.75 0 0 0-.5.707v14.25a.75.75 0 0 0 1 .707A8.237 8.237 0 0 1 6 18.75c1.995 0 3.823.707 5.25 1.886V4.533ZM12.75 20.636A8.214 8.214 0 0 1 18 18.75c1.68 0 3.282.466 4.75 1.285a.75.75 0 0 0 1-.707V4.262a.75.75 0 0 0-.5-.707A9.735 9.735 0 0 0 18 3a9.707 9.707 0 0 0-5.25 1.533v16.103Z" />
+    <header class="glass-header sticky top-0 z-50 border-b border-gray-100 bg-white/90 backdrop-blur-md">
+        <div class="container-premium px-3 sm:px-4 lg:px-6">
+            <div class="flex items-center justify-between gap-3 py-3 sm:py-4">
+
+                <!-- Esquerda -->
+                <div class="flex items-center gap-2 sm:gap-3 flex-1 min-w-0">
+
+                    <!-- Voltar -->
+                    <a href="../home.html"
+                    class="flex-shrink-0 p-2 rounded-full hover:bg-gray-100 transition-colors text-gray-500 hover:text-gray-900"
+                    title="Voltar ao início">
+                        <svg xmlns="http://www.w3.org/2000/svg"
+                            fill="none"
+                            viewBox="0 0 24 24"
+                            stroke-width="2"
+                            stroke="currentColor"
+                            class="w-5 h-5">
+                            <path stroke-linecap="round"
+                                stroke-linejoin="round"
+                                d="M10.5 19.5 3 12m0 0 7.5-7.5M3 12h18" />
                         </svg>
+                    </a>
+
+                    <!-- Logo -->
+                    <div class="flex items-center gap-2 sm:gap-3 min-w-0">
+
+                        <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-gradient-to-br from-blue-900 to-blue-600 flex items-center justify-center text-white shadow-lg shadow-blue-900/20 flex-shrink-0">
+                            <svg xmlns="http://www.w3.org/2000/svg"
+                                viewBox="0 0 24 24"
+                                fill="currentColor"
+                                class="w-5 h-5 sm:w-6 sm:h-6">
+                                <path d="M11.25 4.533A9.707 9.707 0 0 0 6 3a9.735 9.735 0 0 0-3.25.555.75.75 0 0 0-.5.707v14.25a.75.75 0 0 0 1 .707A8.237 8.237 0 0 1 6 18.75c1.995 0 3.823.707 5.25 1.886V4.533ZM12.75 20.636A8.214 8.214 0 0 1 18 18.75c1.68 0 3.282.466 4.75 1.285a.75.75 0 0 0 1-.707V4.262a.75.75 0 0 0-.5-.707A9.735 9.735 0 0 0 18 3a9.707 9.707 0 0 0-5.25 1.533v16.103Z" />
+                            </svg>
+                        </div>
+
+                        <span class="font-bold text-blue-600 text-[15px] sm:text-lg lg:text-xl leading-none whitespace-nowrap">
+                            UCM HelpDesk
+                        </span>
+
                     </div>
-                    <span class="text-xl font-bold text-blue-600 leading-tight">UCM HelpDesk</span>
                 </div>
+
+                <!-- Badge -->
+                <div class="flex-shrink-0">
+
+                    <!-- Mobile -->
+                    <span class="inline-flex sm:hidden items-center rounded-full border border-blue-100 bg-blue-50 px-2 py-1 text-[11px] font-medium text-blue-600 whitespace-nowrap">
+                        Propinas
+                    </span>
+
+                    <!-- Desktop -->
+                    <span class="hidden sm:inline-flex items-center rounded-full border border-blue-100 bg-blue-50 px-3 py-1.5 text-sm font-medium text-blue-600 whitespace-nowrap">
+                        Propinas & Pagamentos
+                    </span>
+
+                </div>
+
             </div>
-            <span class="text-sm font-medium text-blue-600 bg-blue-50 px-3 py-1 rounded-full border border-blue-100">Propinas & Pagamentos</span>
         </div>
     </header>
 
@@ -351,7 +391,7 @@
 
             <!-- Secção Inferior: Copyright e Créditos -->
             <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-sm text-gray-500 text-center sm:text-left">
-                <p>© 2026 UCM HelpDesk. Todos os direitos reservados.</p>
+               <p class="text-[0.80rem] sm:text-sm">© 2026 UCM HelpDesk. Todos os direitos reservados.</p>
                 <p class="flex items-center gap-1">
                     Desenvolvido com <span class="text-red-500 animate-pulse">❤</span> pela 
                     <a href="https://mindstack.online" target="_blank" class="relative inline-block font-semibold text-[#f58b1d] after:content-[''] after:absolute after:left-0 after:bottom-0 after:h-[2px] after:w-full after:bg-[#f58b1d] after:origin-right after:scale-x-0 after:transition-transform after:duration-300 hover:after:origin-left hover:after:scale-x-100">
